@@ -1,0 +1,8 @@
+<div class="antialiase">
+  <app-sidebar *ngIf="isAuthenticated && showMenu"></app-sidebar>
+  <app-sidenav *ngIf="isAuthenticated && showMenu"></app-sidenav>
+  <router-outlet></router-outlet>
+  <app-chatbot *ngIf="isAuthenticated && showMenu"></app-chatbot>
+
+
+</div>

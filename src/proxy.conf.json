@@ -1,0 +1,11 @@
+{
+  "/api": {
+    "target": "https://lucky-wondrous-ox.ngrok-free.app",
+    "secure": false,
+    "changeOrigin": true,
+    "logLevel": "debug",
+    "pathRewrite": {
+      "^/api": ""
+    }
+  }
+}
